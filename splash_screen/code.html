@@ -1,0 +1,209 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>Sahulat ID - Splash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Nunito+Sans:wght@800&amp;family=Playfair+Display:wght@700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#191f32",
+                    "primary-fixed-dim": "#b2c5ff",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-background": "#dce1fb",
+                    "surface-container-highest": "#2e3448",
+                    "on-surface": "#dce1fb",
+                    "inverse-surface": "#dce1fb",
+                    "surface-container-low": "#151b2d",
+                    "secondary-fixed": "#ffe08f",
+                    "on-tertiary-fixed": "#410001",
+                    "on-primary-fixed-variant": "#0040a1",
+                    "on-primary-container": "#002565",
+                    "tertiary": "#ffb4a9",
+                    "surface-variant": "#2e3448",
+                    "inverse-on-surface": "#2a3043",
+                    "surface-dim": "#0c1325",
+                    "on-secondary": "#3d2e00",
+                    "secondary-fixed-dim": "#e6c364",
+                    "outline": "#8c90a1",
+                    "on-secondary-fixed-variant": "#584400",
+                    "surface-tint": "#b2c5ff",
+                    "on-tertiary-fixed-variant": "#930004",
+                    "surface": "#0c1325",
+                    "surface-container-lowest": "#070d1f",
+                    "on-surface-variant": "#c2c6d8",
+                    "inverse-primary": "#0056d2",
+                    "on-error-container": "#ffdad6",
+                    "outline-variant": "#424655",
+                    "primary": "#b2c5ff",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "error": "#ffb4ab",
+                    "background": "#0c1325",
+                    "on-primary-fixed": "#001848",
+                    "secondary-container": "#785d00",
+                    "on-primary": "#002b73",
+                    "on-tertiary": "#690002",
+                    "primary-fixed": "#dae2ff",
+                    "primary-container": "#5b8cff",
+                    "surface-container-high": "#23293d",
+                    "on-tertiary-container": "#5c0001",
+                    "surface-bright": "#33384c",
+                    "on-error": "#690005",
+                    "tertiary-container": "#ff5544",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#fdd977",
+                    "secondary": "#e6c364",
+                    "on-secondary-fixed": "#241a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-desktop": "40px",
+                    "gutter": "16px",
+                    "card-padding": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-brand": ["Playfair Display"],
+                    "body-lg": ["DM Sans"],
+                    "headline-lg": ["Nunito Sans"],
+                    "body-md": ["DM Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"],
+                    "label-sm": ["DM Sans"],
+                    "headline-md": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "display-brand": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "30px", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 48;
+        }
+        
+        .bg-splash-gradient {
+            background: linear-gradient(180deg, #070D1F 0%, #070D1F 60%, #0E1E45 100%);
+        }
+
+        @keyframes progress-shimmer {
+            0% { width: 0%; }
+            50% { width: 70%; }
+            100% { width: 100%; }
+        }
+
+        .progress-fill {
+            animation: progress-shimmer 2.5s ease-out forwards;
+        }
+
+        @keyframes pulse-subtle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.9; transform: scale(1.02); }
+        }
+
+        .animate-brand-pulse {
+            animation: pulse-subtle 3s infinite ease-in-out;
+        }
+
+        .glass-rim {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest font-body-md text-on-surface overflow-hidden selection:bg-primary-container">
+<!-- Splash Screen Wrapper -->
+<main class="relative h-screen w-full flex flex-col items-center justify-center bg-splash-gradient overflow-hidden">
+<!-- Center Composition -->
+<div class="flex flex-col items-center z-10 animate-brand-pulse">
+<!-- Top Gold Line -->
+<div class="w-[160px] h-[1px] bg-secondary opacity-40 mb-8"></div>
+<!-- Shield Icon Container -->
+<div class="relative flex items-center justify-center mb-8">
+<div class="absolute w-24 h-24 bg-primary/10 rounded-full blur-2xl"></div>
+<span class="material-symbols-outlined text-[72px] text-white leading-none">shield_with_heart</span>
+</div>
+<!-- Bottom Gold Line -->
+<div class="w-[160px] h-[1px] bg-secondary opacity-40 mb-10"></div>
+<!-- Branding -->
+<div class="text-center space-y-4">
+<h1 class="font-display-brand text-[38px] text-white tracking-tight leading-none">
+                    Sahulat ID
+                </h1>
+<p class="font-body-md text-[13px] text-[#8898B3] tracking-wide">
+                    Your Emergency Identity. Always Ready.
+                </p>
+<!-- Decorative Blue Divider -->
+<div class="flex flex-col items-center pt-2">
+<div class="w-[40px] h-[2px] bg-[#1E6FFF] mb-3"></div>
+<span class="font-body-lg text-[11px] font-semibold tracking-[0.2em] text-[#4D93FF]">
+                        WELCOME TO THE APP
+                    </span>
+</div>
+</div>
+</div>
+<!-- Atmospheric Background Elements -->
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none">
+<div class="absolute top-[-10%] right-[-10%] w-[400px] h-[400px] bg-primary/5 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[350px] h-[350px] bg-secondary/5 rounded-full blur-[100px]"></div>
+</div>
+<!-- Bottom Status -->
+<div class="absolute bottom-[48px] flex flex-col items-center space-y-6">
+<!-- Progress Bar -->
+<div class="w-[140px] h-[2px] bg-white/10 rounded-full overflow-hidden">
+<div class="progress-fill h-full bg-gradient-to-r from-[#1E6FFF] to-[#4D93FF] rounded-full"></div>
+</div>
+<!-- Metadata -->
+<div class="text-center">
+<span class="font-label-sm text-[10px] text-white/30 uppercase tracking-[0.15em]">Powered by ZaFas</span>
+</div>
+</div>
+</main>
+<!-- Optional Interaction Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Atmospheric micro-interaction: Subtle parallax on mouse move
+            if (window.innerWidth > 768) {
+                document.body.addEventListener('mousemove', (e) => {
+                    const x = (e.clientX / window.innerWidth - 0.5) * 15;
+                    const y = (e.clientY / window.innerHeight - 0.5) * 15;
+                    const brand = document.querySelector('.animate-brand-pulse');
+                    if (brand) {
+                        brand.style.transform = `translate(${x}px, ${y}px)`;
+                    }
+                });
+            }
+
+            // Optional transition out simulation after progress completes
+            setTimeout(() => {
+                const overlay = document.createElement('div');
+                overlay.className = 'fixed inset-0 bg-surface-container-lowest z-[100] transition-opacity duration-700 opacity-0 pointer-events-none';
+                document.body.appendChild(overlay);
+                // In a real app, logic would route to Screen 2 here
+            }, 2500);
+        });
+    </script>
+
+
+<div class="fixed inset-0 bg-surface-container-lowest z-[100] transition-opacity duration-700 opacity-0 pointer-events-none"></div></body></html>

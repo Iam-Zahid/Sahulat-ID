@@ -1,0 +1,250 @@
+<!DOCTYPE html><html class="dark" lang="en" style="width: 390px; height: 1185px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>Emergency QR Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Nunito+Sans:wght@700;800;900&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#191f32",
+                    "primary-fixed-dim": "#b2c5ff",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-background": "#dce1fb",
+                    "surface-container-highest": "#2e3448",
+                    "on-surface": "#dce1fb",
+                    "inverse-surface": "#dce1fb",
+                    "surface-container-low": "#151b2d",
+                    "secondary-fixed": "#ffe08f",
+                    "on-tertiary-fixed": "#410001",
+                    "on-primary-fixed-variant": "#0040a1",
+                    "on-primary-container": "#002565",
+                    "tertiary": "#ffb4a9",
+                    "surface-variant": "#2e3448",
+                    "inverse-on-surface": "#2a3043",
+                    "surface-dim": "#0c1325",
+                    "on-secondary": "#3d2e00",
+                    "secondary-fixed-dim": "#e6c364",
+                    "outline": "#8c90a1",
+                    "on-secondary-fixed-variant": "#584400",
+                    "surface-tint": "#b2c5ff",
+                    "on-tertiary-fixed-variant": "#930004",
+                    "surface": "#0c1325",
+                    "surface-container-lowest": "#070d1f",
+                    "on-surface-variant": "#c2c6d8",
+                    "inverse-primary": "#0056d2",
+                    "on-error-container": "#ffdad6",
+                    "outline-variant": "#424655",
+                    "primary": "#b2c5ff",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "error": "#ffb4ab",
+                    "background": "#0c1325",
+                    "on-primary-fixed": "#001848",
+                    "secondary-container": "#785d00",
+                    "on-primary": "#002b73",
+                    "on-tertiary": "#690002",
+                    "primary-fixed": "#dae2ff",
+                    "primary-container": "#5b8cff",
+                    "surface-container-high": "#23293d",
+                    "on-tertiary-container": "#5c0001",
+                    "surface-bright": "#33384c",
+                    "on-error": "#690005",
+                    "tertiary-container": "#ff5544",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#fdd977",
+                    "secondary": "#e6c364",
+                    "on-secondary-fixed": "#241a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "2xl": "1rem",
+                    "3xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-desktop": "40px",
+                    "gutter": "16px",
+                    "card-padding": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-brand": ["Playfair Display"],
+                    "body-lg": ["DM Sans"],
+                    "headline-lg": ["Nunito Sans"],
+                    "body-md": ["DM Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"],
+                    "label-sm": ["DM Sans"],
+                    "headline-md": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "display-brand": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "30px", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .qr-gradient-border {
+            background: linear-gradient(135deg, rgba(178, 197, 255, 0.2), rgba(178, 197, 255, 0.05));
+            border: 1px solid rgba(178, 197, 255, 0.25);
+        }
+        .glass-rim {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+        }
+        .pulse-red {
+            animation: pulse-red 2s infinite;
+        }
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 0 0 rgba(255, 180, 169, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 180, 169, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 180, 169, 0); }
+        }
+        body {
+            background-color: #070D1F;
+            color: #dce1fb;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 w-full z-50 h-[130px] flex items-end pb-4 px-margin-mobile bg-transparent">
+<div class="flex justify-between items-center w-full">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low/50 backdrop-blur-md hover:opacity-80 transition-opacity active:scale-95 duration-150">
+
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-fixed-dim tracking-tight">Emergency QR Card</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low/50 backdrop-blur-md hover:opacity-80 transition-opacity active:scale-95 duration-150">
+
+</button><button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low/50 backdrop-blur-md hover:opacity-80 transition-opacity active:scale-95 duration-150 ml-2">
+
+</button>
+</div>
+</header>
+<main class="pt-[140px] pb-24 px-margin-mobile flex flex-col items-center">
+<!-- Main QR Card -->
+<div class="w-full max-w-md bg-[#0E1E45] rounded-[28px] qr-gradient-border glass-rim p-6 flex flex-col items-center relative overflow-hidden" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1);">
+<!-- Subtle background branding element -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="w-full flex justify-center mb-4">
+<span class="font-label-sm text-label-sm tracking-widest text-primary-container uppercase">SAHULAT ID — EMERGENCY PROFILE</span>
+</div>
+<!-- QR Box -->
+<div class="bg-white rounded-[18px] flex items-center justify-center shadow-2xl mb-6 w-[280px] h-[280px] p-2">
+<img alt="Emergency QR Code" class="w-full h-full object-contain" data-alt="A clean and precise high-contrast black and white QR code centered on a stark white rounded square background. The lighting is perfectly flat to ensure maximum scanability. The overall aesthetic is professional, technical, and medical-grade, fitting within a high-end health data security application. The image is crisp, with no artifacts, symbolizing digital reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwo27IcAm8nc2dpPQm_gRNgPFyPPjhVZ-v8ccQPUc3E4yGq8i5oFiX679GeeiXkxVqdrcoMBGiMYlU8rOweurOO4CBlR576w7z0ijgppikMS3sxjFzod__C052csrfu_QGQOWr8FampqINWdGlfeTOqmdjtWudjnNYCim-tbn-Scw5SLRSPLHnPCdRymqCjYJbTRocOeLx2uar2Dfr9ZZlHAg2w43TXrBpuT_TBmO4aeNoxIsfzcZ1FnL0tYTLkVzL8u-8b8Qlvas">
+</div>
+<!-- Personal Info -->
+<div class="text-center mb-6">
+<h2 class="font-headline-md text-headline-md text-white mb-1">Ahmed Khan</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant/80">S/O Malik Khan • 0301-1234567</p>
+</div>
+<!-- Medical Chips -->
+<div class="flex flex-wrap justify-center gap-2 mb-8">
+<!-- Blood Chip -->
+<div class="px-4 py-1.5 rounded-full bg-error-container/20 border border-error/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[18px]" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="font-label-sm text-label-sm text-error uppercase">B+</span>
+</div>
+<!-- Condition Chip -->
+<div class="px-4 py-1.5 rounded-full bg-primary-container/20 border border-primary/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">medical_information</span>
+<span class="font-label-sm text-label-sm text-primary">Diabetes</span>
+</div>
+<!-- Allergy Chip -->
+<div class="px-4 py-1.5 rounded-full bg-secondary-container/20 border border-secondary/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span class="font-label-sm text-label-sm text-secondary">Penicillin</span>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="w-full pt-4 border-t border-white/10 text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant italic">Scan this QR in an emergency situation</p>
+</div>
+</div>
+<!-- Action Buttons Section -->
+<div class="w-full max-w-md mt-10 space-y-4">
+<!-- Save to Gallery -->
+<button class="w-full h-20 bg-[#132354] rounded-[16px] border border-primary-container/20 glass-rim flex items-center px-6 hover:opacity-90 active:scale-[0.98] transition-all">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-primary">download</span>
+</div>
+<div class="text-left">
+<span class="block font-body-lg text-body-lg text-white font-semibold">Save to Gallery</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Store an offline copy on your phone</span>
+</div>
+</button>
+<!-- Set as Lock Screen -->
+<button class="w-full h-20 bg-gradient-to-r from-primary-container to-primary rounded-[16px] flex items-center px-6 hover:brightness-110 active:scale-[0.98] transition-all shadow-lg shadow-primary-container/20">
+<div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">wallpaper</span>
+</div>
+<div class="text-left">
+<span class="block font-body-lg text-body-lg text-on-primary-container font-bold">Set as Lock Screen</span>
+<span class="block font-label-sm text-label-sm text-on-primary-container/80">Keep medical info visible when locked</span>
+</div>
+</button>
+</div>
+<!-- Privacy Footer -->
+<footer class="mt-12 mb-8 flex items-center gap-2 opacity-60">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<p class="font-label-sm text-label-sm text-[#8898B3]">All data is stored offline on your device only</p>
+</footer>
+</main>
+<!-- Bottom Nav Bar (Shared Component) -->
+
+<script>
+        // Micro-interaction for the QR card on mount
+        document.addEventListener('DOMContentLoaded', () => {
+            const card = document.querySelector('.qr-gradient-border');
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                card.style.transition = 'all 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, 100);
+        });
+
+        // Toggle Active State logic for Bottom Nav
+        const navItems = document.querySelectorAll('nav a');
+        navItems.forEach(item => {
+            item.addEventListener('click', (e) => {
+                navItems.forEach(nav => {
+                    nav.className = "flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors";
+                    const span = nav.querySelector('.material-symbols-outlined');
+                    if (span) span.style.fontVariationSettings = "'FILL' 0";
+                });
+                item.className = "flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 transition-all scale-90 duration-200";
+                const activeSpan = item.querySelector('.material-symbols-outlined');
+                if (activeSpan) activeSpan.style.fontVariationSettings = "'FILL' 1";
+            });
+        });
+    </script>
+
+
+
+
+<div id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true" style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div></body></html>
